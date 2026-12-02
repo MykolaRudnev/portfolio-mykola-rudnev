@@ -36,7 +36,8 @@ export function buildPageMetadata({
       "Core Web Vitals",
       "remote B2B EU",
       "Claspwell",
-      "HUBER SE",
+      "Duehint",
+      "European B2B Hyvä",
     ],
     verification: {
       google: "KKQ-tlyd6OxMLIEsi7OzSwUcX_7PDCs-nwvgwEHGI4U",

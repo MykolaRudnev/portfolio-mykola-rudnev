@@ -95,11 +95,12 @@ function PersonalIntro() {
                 engagement and direct communication.
               </p>
               <p>
-                <strong className="text-ink">What I do now:</strong> Direct freelance frontend for{" "}
-                <strong className="text-ink">HUBER SE</strong> — Magento Open Source + Hyvä Theme,
+                <strong className="text-ink">What I do now:</strong> Direct freelance frontend for a{" "}
+                <strong className="text-ink">European B2B manufacturer</strong> — Magento Open Source + Hyvä Theme,
                 Checkout and CMS after an Adobe Commerce headless stack. I also ship{" "}
-                <strong className="text-ink">Claspwell</strong>, my own Magento 2 / Hyvä AI sales
-                assistant (Next.js, Payload CMS, Fastify, Alpine widget). Comfortable across
+                <strong className="text-ink">Duehint</strong> (invoice reminder B2B SaaS) and{" "}
+                <strong className="text-ink">Claspwell</strong>, my Magento 2 / Hyvä AI sales
+                assistant (Postgres catalog sync, SQL/keyword search, Next.js, Fastify, Alpine widget). Comfortable across
                 storefronts, CMS, checkout, performance, and product-grade SPAs.
               </p>
               <p>
@@ -135,14 +136,14 @@ function AudiencePathSection() {
         <div className="grid md:grid-cols-2 gap-6">
           <AudienceCard
             title="Hire a Front-end Developer"
-            description="React, Next.js, TypeScript — e-commerce, marketplaces, recruitment and product UIs, plus a shipped Next.js product (Claspwell). Shopify Liquid themes alongside Magento work."
+            description="React, Next.js, TypeScript — e-commerce, marketplaces, recruitment and product UIs, plus shipped products (Duehint, Claspwell). Shopify Liquid themes alongside Magento work."
             to={ROUTES.frontendDeveloper}
             event="cta_frontend_hire"
             ctaLabel="Hire a senior front-end engineer"
           />
           <AudienceCard
             title="Hire Magento 2 / Hyvä support"
-            description="Direct storefront help after 16+ Magento projects — HUBER SE Hyvä rebuild (Lighthouse 99–100 on catalog), Claspwell Magento AI, Housetipster, Edycja, enterprise BAT/Catering24/Solar, PLP/PDP/checkout/CMS, performance and ongoing support."
+            description="Direct storefront help after 16+ Magento projects — European B2B Hyvä rebuild (Lighthouse 99–100 on catalog), technical SEO meta pipelines, Claspwell Magento AI, Housetipster, Edycja, enterprise BAT/Catering24/Solar, PLP/PDP/checkout/CMS, performance and ongoing support."
             to={ROUTES.magentoSupport}
             event="cta_magento_support"
             ctaLabel="Hire a Hyvä frontend developer"

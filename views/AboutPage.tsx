@@ -36,8 +36,8 @@ export function AboutPage() {
           <p>
             If you need to <strong className="text-ink">hire a senior front-end engineer</strong>{" "}
             who already ships production code — React, Next.js, TypeScript, Magento 2 / Hyvä, Shopify
-            Liquid — this is the profile. Recent public work: the HUBER SE Hyvä storefront (catalog
-            Lighthouse 99–100) and Claspwell, a Magento-native AI sales assistant he built as founder.
+            Liquid — this is the profile. Recent work: a European B2B Hyvä storefront (catalog
+            Lighthouse 99–100), Duehint (live B2B SaaS for invoice reminders), and Claspwell, a Magento-native AI sales assistant he built as founder.
           </p>
           <p>
             Engagement is direct B2B: screening call for hiring managers, or a short store brief for
