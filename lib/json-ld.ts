@@ -11,9 +11,9 @@ export const personJsonLd = {
   givenName: "Mykola",
   familyName: "Rudnev",
   alternateName: ["Mykola Rudniev"],
-  jobTitle: "Senior Front-End Engineer",
+  jobTitle: "Lead Full Stack Developer",
   description:
-    "Senior front-end engineer to hire for React, Next.js, TypeScript, Magento 2 / Hyvä and Shopify. Based in Lublin, Poland. Remote B2B across the EU. Current work: European B2B manufacturer Hyvä storefront, Duehint B2B SaaS, and Claspwell Magento AI.",
+    "Lead Full Stack Developer — E-commerce — React, Next.js, TypeScript, Magento 2 / Hyvä, Shopify, Node.js. Based in Lublin, Poland. Remote B2B across the EU. Current work: HUBER SE Hyvä storefront, Duehint B2B SaaS, and Claspwell Magento AI.",
   url: SITE_URL,
   image: `${SITE_URL}/images/mrudnev-avatar.png`,
   email: "mailto:rudnevmykola@gmail.com",
@@ -32,21 +32,21 @@ export const personJsonLd = {
     "@type": "Place",
     name: "Lublin, Poland",
   },
-  worksFor: { "@type": "Organization", name: "Self-employed (freelance)" },
+  worksFor: { "@type": "Organization", name: "HUBER SE" },
   alumniOf: {
     "@type": "CollegeOrUniversity",
     name: "University of Economics and Innovation in Lublin",
   },
   hasOccupation: {
     "@type": "Occupation",
-    name: "Senior Front-End Developer",
+    name: "Lead Full Stack Developer",
     occupationalCategory: "15-1254.00",
     skills: "React, Next.js, TypeScript, Magento 2, Hyvä, Shopify, Core Web Vitals, technical SEO",
   },
   knowsLanguage: ["en", "pl", "uk", "ru"],
   knowsAbout: [
-    "Senior Front-End Development",
-    "Hire Senior Front-End Engineer",
+    "Lead Full Stack Development",
+    "Hire Lead Full Stack Developer",
     "React.js",
     "Next.js",
     "TypeScript",
@@ -65,11 +65,11 @@ export const personJsonLd = {
 export const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: "Mykola Rudnev — Senior Front-End Engineer",
+  name: "Mykola Rudnev — Lead Full Stack Developer",
   url: `${SITE_URL}/`,
   inLanguage: "en",
   description:
-    "Hire Mykola Rudnev for senior front-end work: React, Next.js, TypeScript, Magento 2 / Hyvä, Shopify. Remote B2B, EU.",
+    "Hire Mykola Rudnev for lead full stack work: React, Next.js, TypeScript, Magento 2 / Hyvä, Shopify, Node.js. Remote B2B, EU.",
   author: { "@id": PERSON_ID },
   about: { "@id": PERSON_ID },
 }

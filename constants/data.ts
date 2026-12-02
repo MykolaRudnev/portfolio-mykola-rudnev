@@ -1,4 +1,9 @@
 import { Project, Skill, WorkExperience, Recommendation, Education, Course, Language } from "@/types"
+import {
+    GENERIC_PROJECT_THUMBNAIL,
+    HUBER_SE_LOGO,
+    HUBER_SE_PROJECT_THUMB,
+} from "@/constants/portfolio-images"
 import { FaBitbucket, FaCss3Alt, FaFigma, FaGit, FaGitlab, FaHtml5, FaJs, FaReact, FaWordpress, FaGithub, FaCode, FaDocker, FaJira, FaTrello, FaMagento, FaPaintBrush, FaShopify, FaRobot, FaUsers } from "react-icons/fa";
 import { VscAzureDevops } from "react-icons/vsc";
 import {
@@ -26,16 +31,17 @@ import { BiGitBranch } from "react-icons/bi";
 
 export const projects: Project[] = [
     {
-        name: "European B2B manufacturer",
-        description: "Lead frontend on the Magento Open Source + Hyvä rebuild: migration from Adobe Commerce headless, full redesign, Hyvä Theme / Checkout / CMS. Catalog Lighthouse 99–100. Custom modules such as Cart Share; end-to-end SEO meta pipeline across 16 store views and 7 languages.",
-        image: "/images/projects/huber-se/storefront.jpg",
+        name: "HUBER SE",
+        description: "Lead Full Stack Developer on the Magento Open Source + Hyvä rebuild: migration from Adobe Commerce headless, full redesign, Hyvä Theme / Checkout / CMS. Catalog Lighthouse 99–100. Custom modules such as Cart Share; end-to-end SEO meta pipeline across 16 store views and 7 languages.",
+        link: "https://shop.huber-se.com/",
+        image: HUBER_SE_PROJECT_THUMB,
         technologies: ["Magento 2", "Hyvä", "Hyvä CMS", "Alpine.js", "Tailwind CSS", "PHP"]
     },
     {
         name: "Duehint",
         description: "Commercial B2B SaaS (live in production) for freelancers and small businesses — automates invoice follow-ups and payment reminders. Built end-to-end: product design, Next.js frontend, backend, PostgreSQL, auth, landing page, and production deployment.",
         link: "https://duehint.com/",
-        image: "/images/project-placeholder.png",
+        image: GENERIC_PROJECT_THUMBNAIL,
         technologies: ["Next.js", "TypeScript", "React", "PostgreSQL", "Node.js"]
     },
     {
@@ -282,15 +288,15 @@ export const softSkills: Skill[] = [
 
 export const workExperiences: WorkExperience[] = [
     {
-        company: 'European B2B manufacturer',
-        position: 'Lead Front-End Developer — Magento 2 / Hyvä',
-        period: 'June 2026 - Present',
-        logo: '/images/project-placeholder.png',
+        company: 'HUBER SE',
+        position: 'Lead Full Stack Developer — Magento 2 / Hyvä',
+        period: 'January 2026 - Present',
+        logo: HUBER_SE_LOGO,
         responsibilities: [
-            'Direct client Magento 2 / Hyvä B2B e-commerce platform (self-employed / remote, EU):',
-            'Leading frontend delivery for the customer-facing storefront as the main frontend contact.',
-            'Same storefront started at Lufed IT — continued under a direct freelance contract with the client.',
-            'Translating business, SEO and marketing requirements into frontend tasks and Magento module work.',
+            'HUBER SE — Magento 2 / Hyvä B2B e-commerce platform:',
+            'Jan 2026 – Jun 2026: Lead Frontend Developer on the Adobe Commerce headless → Magento Open Source + Hyvä rebuild.',
+            'Jul 2026 – Present: Lead Full Stack Developer — storefront delivery, Magento modules with backend, and technical SEO.',
+            'Leading customer-facing delivery as the main frontend contact; translating business, SEO and marketing requirements into implementation.',
             'Building Hyvä CMS structures, reusable components, translations and multi-store frontend improvements.',
             'Implementing features across CMS pages, PLP, PDP, cart, Hyvä Checkout and customer account.',
             'Shipping custom Magento modules with backend (example: Cart Share — snapshot from cart, review URL, live recipient prices, admin grid).',
@@ -298,22 +304,6 @@ export const workExperiences: WorkExperience[] = [
             'SEO meta-text pipeline (16 store views, 7 languages): read-only audit, safe single-transaction migration, DeepL + glossary workflow, automated raw-HTML verification.',
             'Added ~4,600 meta titles and descriptions across categories, products, and blog — zero overwrites of existing content; byte-identical German source store.',
             'Audited 34,558 products to isolate 570 indexable SKUs; verified 3,124 pages automatically with 200+ unit tests (0 regressions); found redirect loops and silent language fallbacks.',
-        ]
-    },
-    {
-        company: 'Lufed IT',
-        position: 'Senior Front-End Developer',
-        period: 'January 2026 - June 2026',
-        logo: '/images/lufed-it.png',
-        responsibilities: [
-            'E-Commerce / Magento 2 (Hyvä Theme) — European B2B manufacturer storefront:',
-            'Started the Hyvä rebuild as sole Front-End Developer: Magento Open Source + Hyvä after Adobe Commerce headless.',
-            'Full ownership of Home, Category (PLP), Product (PDP), Cart, Hyvä Checkout and Customer Account.',
-            'Drove redesign and migration from Adobe Commerce / Enterprise headless to Hyvä Theme, Hyvä Checkout and Hyvä CMS.',
-            'Building reusable components with Hyvä CMS and a scalable component system.',
-            'Task management for frontend and backend work; collaborated on Magento modules.',
-            'Direct client communication and close work with SEO on Core Web Vitals and technical SEO.',
-            'Frontend went to production in this window (January–July 2026 including the direct-client continuation).'
         ]
     },
     {

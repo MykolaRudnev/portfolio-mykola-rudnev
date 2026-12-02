@@ -106,7 +106,7 @@ export function MagentoHyvaSupportPage() {
     <>
       <PageHeader
         title="Magento 2 / Hyvä support — direct, no middlemen"
-        subtitle="I help e-commerce teams build and fix Magento 2 / Hyvä frontends: faster, cleaner, and without agency overhead. Current work: European B2B Hyvä rebuild (Lighthouse 99–100 on catalog), technical SEO meta pipelines, and Claspwell, a Magento-native AI assistant I built end-to-end."
+        subtitle="I help e-commerce teams build and fix Magento 2 / Hyvä frontends: faster, cleaner, and without agency overhead. Current work: HUBER SE Hyvä rebuild (Lighthouse 99–100 on catalog), technical SEO meta pipelines, and Claspwell, a Magento-native AI assistant I built end-to-end."
       >
         <HeaderCtas />
       </PageHeader>
@@ -242,7 +242,7 @@ export function MagentoHyvaSupportPage() {
             <PrefetchLink href={ROUTES.caseStudies} className="text-accent underline underline-offset-4 hover:text-accent">
               full portfolio
             </PrefetchLink>{" "}
-            for React / Next.js, Shopify and in-depth case studies (European B2B Hyvä, Duehint, Claspwell, Glasy, HRK).
+            for React / Next.js, Shopify and in-depth case studies (HUBER SE, Duehint, Claspwell, Glasy, HRK).
           </p>
         </GlassCard>
         <ProjectsGridLazy

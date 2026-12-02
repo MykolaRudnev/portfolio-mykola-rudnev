@@ -23,9 +23,8 @@ export function buildPageMetadata({
     keywords: [
       "Mykola Rudnev",
       "Mykola Rudniev",
-      "hire senior front-end engineer",
-      "hire senior frontend developer",
-      "Senior Front-End Developer",
+      "hire lead full stack developer",
+      "Lead Full Stack Developer",
       "React",
       "Next.js",
       "TypeScript",
@@ -37,7 +36,7 @@ export function buildPageMetadata({
       "remote B2B EU",
       "Claspwell",
       "Duehint",
-      "European B2B Hyvä",
+      "HUBER SE",
     ],
     verification: {
       google: "KKQ-tlyd6OxMLIEsi7OzSwUcX_7PDCs-nwvgwEHGI4U",
@@ -71,7 +70,7 @@ export function buildPageMetadata({
           url: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
           width: 1200,
           height: 630,
-          alt: "Mykola Rudnev — Senior Front-End Developer Portfolio",
+          alt: "Mykola Rudnev — Lead Full Stack Developer Portfolio",
         },
       ],
     },
@@ -87,8 +86,8 @@ export function buildPageMetadata({
 export function getMetadataForPath(path: string): Metadata {
   const meta = PAGE_SEO.find((page) => page.path === path)
   if (!meta) return buildPageMetadata({
-    title: "Mykola Rudnev | Senior Front-End Developer",
-    description: "Senior Front-End Developer — React, Next.js, Magento 2 / Hyvä.",
+    title: "Mykola Rudnev | Lead Full Stack Developer",
+    description: "Lead Full Stack Developer — React, Next.js, TypeScript, Magento 2 / Hyvä, Shopify, Node.js.",
     path,
   })
   return buildPageMetadata(meta)

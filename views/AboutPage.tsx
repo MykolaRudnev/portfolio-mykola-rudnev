@@ -11,7 +11,7 @@ export function AboutPage() {
     <>
       <PageHeader
         title="Who is Mykola Rudnev?"
-        subtitle="Senior Front-End Engineer — the developer to hire for React / Next.js product work and Magento 2 / Hyvä storefronts. Remote B2B, EU."
+        subtitle="Lead Full Stack Developer — React • Next.js • TypeScript • Magento 2 / Hyvä • Shopify • Node.js. Remote B2B, EU."
       >
         <div className="flex flex-wrap justify-center gap-4">
           <CtaButton href={BOOKING_URL} event="cta_book_call">
@@ -29,14 +29,14 @@ export function AboutPage() {
       <section className={`pb-8 ${PAGE_CONTENT_CLASS}`}>
         <GlassCard className="p-8 md:p-10 space-y-5 text-ink-2 leading-relaxed">
           <p>
-            <strong className="text-ink">Mykola Rudnev</strong> is a senior front-end engineer
+            <strong className="text-ink">Mykola Rudnev</strong> is a Lead Full Stack Developer
             based in Lublin, Poland. He works remotely with English- and Polish-speaking product
             teams and Magento store owners across the EU.
           </p>
           <p>
-            If you need to <strong className="text-ink">hire a senior front-end engineer</strong>{" "}
+            If you need to <strong className="text-ink">hire a lead full stack developer</strong>{" "}
             who already ships production code — React, Next.js, TypeScript, Magento 2 / Hyvä, Shopify
-            Liquid — this is the profile. Recent work: a European B2B Hyvä storefront (catalog
+            Liquid — this is the profile. Recent work: the HUBER SE Hyvä storefront (catalog
             Lighthouse 99–100), Duehint (live B2B SaaS for invoice reminders), and Claspwell, a Magento-native AI sales assistant he built as founder.
           </p>
           <p>

@@ -15,7 +15,7 @@ import { PrefetchLink } from "@/components/ui/PrefetchLink"
 const STACK_BADGES = ["React", "Next.js", "TypeScript", "Magento 2", "Hyvä", "Shopify", "Core Web Vitals"]
 
 const PROOF_ITEMS = [
-  "European B2B manufacturer: Adobe Commerce headless → Magento Open Source + Hyvä — Lighthouse 99–100 on catalog pages",
+  "HUBER SE: Adobe Commerce headless → Magento Open Source + Hyvä — Lighthouse 99–100 on catalog pages",
   "Duehint: live B2B SaaS — automated invoice follow-ups and payment reminders (built end-to-end)",
   "Claspwell: founder-built Magento 2 / Hyvä AI assistant — Postgres catalog sync, Next.js site, API, widget, Magento module",
   "Shopify custom themes (Glasy, Pixel25, Warmsome and more) plus 16+ Magento stores and React / Next.js products",

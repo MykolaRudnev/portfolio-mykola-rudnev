@@ -40,9 +40,9 @@ export interface CaseStudy {
 
 export const detailedCaseStudies: CaseStudy[] = [
   {
-    slug: "european-b2b-hyva-migration",
-    title: "European B2B manufacturer — Adobe Commerce headless to Magento Open Source + Hyvä",
-    client: "European B2B manufacturer",
+    slug: "huber-se-hyva-migration",
+    title: "HUBER SE — Adobe Commerce headless to Magento Open Source + Hyvä",
+    client: "HUBER SE",
     industry: "Industrial / B2B equipment",
     projectType: "Storefront migration, redesign, and Hyvä rebuild",
     stack: [
@@ -54,9 +54,10 @@ export const detailedCaseStudies: CaseStudy[] = [
       "Tailwind CSS",
       "PHP",
     ],
-    collaboration: "Started via Lufed IT, then continued under a direct freelance contract with the client",
+    collaboration: "Started via Lufed IT, then direct freelance contract with HUBER SE",
     year: "2026",
     lang: "en",
+    liveUrl: "https://shop.huber-se.com/",
     summary:
       "Sole frontend owner on a six-month rebuild: Adobe Commerce headless replaced with Magento Open Source, Hyvä Theme, Hyvä Checkout and Hyvä CMS. Catalog pages reach Lighthouse 99–100.",
     startingPoint:
@@ -99,14 +100,14 @@ export const detailedCaseStudies: CaseStudy[] = [
     ],
     myRole:
       "Sole front-end owner and delivery lead: architecture, Hyvä UI, CMS, checkout, performance, technical SEO, task breakdown for backend, and custom Magento modules (including Cart Share) implemented with the backend developer.",
-    seoTitle: "European B2B manufacturer — Hyvä Migration & Lighthouse 99 | Mykola Rudnev",
+    seoTitle: "HUBER SE Case Study — Hyvä Migration & Lighthouse 99 | Mykola Rudnev",
     seoDescription:
       "Adobe Commerce headless migrated to Magento Open Source + Hyvä Theme, Checkout and CMS. Sole frontend owner, six months to production, Lighthouse 99–100 on catalog pages.",
     visualProof: [
       {
         label: "Live storefront — homepage",
         afterSrc: "/images/case-studies/huber-se/homepage.jpg",
-        caption: "B2B digital platform on Magento Open Source + Hyvä — hero, CMS content, category tiles.",
+        caption: "HUBER Digital Platform on Magento Open Source + Hyvä — hero, CMS content, category tiles.",
       },
       {
         label: "Live storefront — category (PLP)",

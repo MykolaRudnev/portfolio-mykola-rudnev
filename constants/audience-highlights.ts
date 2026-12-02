@@ -59,8 +59,9 @@ export const REACT_PROJECT_HIGHLIGHTS: ProjectHighlight[] = [
 /** Magento 2 / Hyvä — from CV & portfolio (16+ stores, enterprise & SMB). */
 export const MAGENTO_PROJECT_HIGHLIGHTS: ProjectHighlight[] = [
   {
-    name: "European B2B manufacturer",
+    name: "HUBER SE",
     summary: "Adobe Commerce headless → Magento Open Source + Hyvä — Lighthouse 99–100 on catalog; SEO meta pipeline across 16 store views / 7 languages",
+    link: "https://shop.huber-se.com/",
   },
   {
     name: "Claspwell",

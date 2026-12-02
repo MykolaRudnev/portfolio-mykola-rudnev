@@ -41,7 +41,7 @@ describe("case studies", () => {
 
   it("resolves case study by slug", () => {
     expect(getCaseStudyBySlug("hrk-seo-growth")?.client).toBe("HRK")
-    expect(getCaseStudyBySlug("european-b2b-hyva-migration")?.client).toBe("European B2B manufacturer")
+    expect(getCaseStudyBySlug("huber-se-hyva-migration")?.client).toBe("HUBER SE")
     expect(getCaseStudyBySlug("duehint-b2b-saas")?.client).toBe("Duehint")
     expect(getCaseStudyBySlug("claspwell-magento-ai")?.client).toBe("Claspwell")
     expect(getCaseStudyBySlug("unknown")).toBeUndefined()

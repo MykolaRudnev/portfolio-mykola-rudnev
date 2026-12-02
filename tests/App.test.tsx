@@ -3,7 +3,7 @@ import { render, screen } from "@testing-library/react"
 import { AudienceRouter } from "@/views/AudienceRouter"
 
 describe("Home audience router", () => {
-  it("renders senior positioning and path cards", () => {
+  it("renders lead positioning and path cards", () => {
     render(<AudienceRouter />)
 
     expect(screen.getByRole("heading", { name: /Mykola/i })).toBeInTheDocument()

@@ -34,7 +34,7 @@ export function FrontendDeveloperPage() {
   return (
     <>
       <PageHeader
-        title="Hire a Senior Front-End Engineer"
+        title="Hire a Lead Full Stack Developer"
         subtitle="React, Next.js, TypeScript — the front-end developer to hire for product UI, e-commerce, and shipped products (Duehint, Claspwell). Remote B2B, EU."
       >
         <div className="flex flex-wrap justify-center gap-4">

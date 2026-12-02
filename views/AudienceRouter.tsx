@@ -61,7 +61,7 @@ function PersonalIntro() {
 
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}>
             <p className="text-accent text-sm font-medium uppercase tracking-widest mb-2">
-              Hire a Senior Front-End Engineer
+              Lead Full Stack Developer
             </p>
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
               Mykola{" "}
@@ -70,9 +70,9 @@ function PersonalIntro() {
               </span>
             </h1>
             <p className="text-lg text-ink-2 mb-6 leading-relaxed">
-              The front-end developer to hire for production{" "}
-              <strong className="text-ink">Magento 2 / Hyvä</strong> storefronts and{" "}
-              <strong className="text-ink">React / Next.js / TypeScript</strong> product UIs.
+              E-commerce ·{" "}
+              <strong className="text-ink">React · Next.js · TypeScript</strong> ·{" "}
+              <strong className="text-ink">Magento 2 / Hyvä · Shopify · Node.js</strong>
               Remote B2B across the EU — available now.
             </p>
 
@@ -90,15 +90,15 @@ function PersonalIntro() {
 
             <div className="space-y-4 text-ink-2 leading-relaxed text-base">
               <p>
-                <strong className="text-ink">Profile:</strong> Senior front-end developer focused on
+                <strong className="text-ink">Profile:</strong> Lead Full Stack Developer focused on
                 e-commerce and product teams. I work remotely with teams across the EU — B2B-friendly
                 engagement and direct communication.
               </p>
               <p>
-                <strong className="text-ink">What I do now:</strong> Direct freelance frontend for a{" "}
-                <strong className="text-ink">European B2B manufacturer</strong> — Magento Open Source + Hyvä Theme,
-                Checkout and CMS after an Adobe Commerce headless stack. I also ship{" "}
-                <strong className="text-ink">Duehint</strong> (invoice reminder B2B SaaS) and{" "}
+                <strong className="text-ink">What I do now:</strong>{" "}
+                <strong className="text-ink">HUBER SE</strong> — Magento Open Source + Hyvä Theme,
+                Checkout and CMS after an Adobe Commerce headless stack (Lead Full Stack Developer, Jan 2026 – Present).
+                I also ship <strong className="text-ink">Duehint</strong> (invoice reminder B2B SaaS) and{" "}
                 <strong className="text-ink">Claspwell</strong>, my Magento 2 / Hyvä AI sales
                 assistant (Postgres catalog sync, SQL/keyword search, Next.js, Fastify, Alpine widget). Comfortable across
                 storefronts, CMS, checkout, performance, and product-grade SPAs.
@@ -139,11 +139,11 @@ function AudiencePathSection() {
             description="React, Next.js, TypeScript — e-commerce, marketplaces, recruitment and product UIs, plus shipped products (Duehint, Claspwell). Shopify Liquid themes alongside Magento work."
             to={ROUTES.frontendDeveloper}
             event="cta_frontend_hire"
-            ctaLabel="Hire a senior front-end engineer"
+            ctaLabel="Hire a lead full stack developer"
           />
           <AudienceCard
             title="Hire Magento 2 / Hyvä support"
-            description="Direct storefront help after 16+ Magento projects — European B2B Hyvä rebuild (Lighthouse 99–100 on catalog), technical SEO meta pipelines, Claspwell Magento AI, Housetipster, Edycja, enterprise BAT/Catering24/Solar, PLP/PDP/checkout/CMS, performance and ongoing support."
+            description="Direct storefront help after 16+ Magento projects — HUBER SE Hyvä rebuild (Lighthouse 99–100 on catalog), technical SEO meta pipelines, Claspwell Magento AI, Housetipster, Edycja, enterprise BAT/Catering24/Solar, PLP/PDP/checkout/CMS, performance and ongoing support."
             to={ROUTES.magentoSupport}
             event="cta_magento_support"
             ctaLabel="Hire a Hyvä frontend developer"
