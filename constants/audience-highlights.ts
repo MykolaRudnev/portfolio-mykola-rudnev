@@ -7,8 +7,13 @@ export interface ProjectHighlight {
 /** React / Next.js / Gatsby — from CV & portfolio (For Better Future, product work, own SaaS). */
 export const REACT_PROJECT_HIGHLIGHTS: ProjectHighlight[] = [
   {
+    name: "Duehint",
+    summary: "Commercial B2B SaaS (live) — invoice follow-ups and payment reminders for freelancers & small businesses; built end-to-end",
+    link: "https://duehint.com/",
+  },
+  {
     name: "Claspwell",
-    summary: "Founder-built Magento AI assistant — Next.js + Payload CMS site, Fastify API, Alpine widget",
+    summary: "Founder-built Magento AI assistant — Next.js + Payload CMS, Postgres catalog sync, SQL/keyword search, Alpine widget",
     link: "https://www.claspwell.com/",
   },
   {
@@ -55,12 +60,12 @@ export const REACT_PROJECT_HIGHLIGHTS: ProjectHighlight[] = [
 export const MAGENTO_PROJECT_HIGHLIGHTS: ProjectHighlight[] = [
   {
     name: "HUBER SE",
-    summary: "Adobe Commerce headless → Magento Open Source + Hyvä Theme / Checkout / CMS — Lighthouse 99–100 on catalog",
+    summary: "Adobe Commerce headless → Magento Open Source + Hyvä — Lighthouse 99–100 on catalog; SEO meta pipeline across 16 store views / 7 languages",
     link: "https://shop.huber-se.com/",
   },
   {
     name: "Claspwell",
-    summary: "Own Magento 2 / Hyvä AI sales assistant — category-first catalog chat, EU-hosted",
+    summary: "Own Magento 2 / Hyvä AI sales assistant — Postgres catalog sync, SQL/keyword search, EU-hosted",
     link: "https://www.claspwell.com/",
   },
   {

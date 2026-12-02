@@ -106,7 +106,7 @@ export function MagentoHyvaSupportPage() {
     <>
       <PageHeader
         title="Magento 2 / Hyvä support — direct, no middlemen"
-        subtitle="I help e-commerce teams build and fix Magento 2 / Hyvä frontends: faster, cleaner, and without agency overhead. Current work: HUBER SE Hyvä rebuild (Lighthouse 99–100 on catalog) and Claspwell, a Magento-native AI assistant I built end-to-end."
+        subtitle="I help e-commerce teams build and fix Magento 2 / Hyvä frontends: faster, cleaner, and without agency overhead. Current work: HUBER SE Hyvä rebuild (Lighthouse 99–100 on catalog), technical SEO meta pipelines, and Claspwell, a Magento-native AI assistant I built end-to-end."
       >
         <HeaderCtas />
       </PageHeader>
@@ -116,7 +116,7 @@ export function MagentoHyvaSupportPage() {
           <h2 className="text-2xl font-bold mb-2">Magento 2 stores I&apos;ve worked on</h2>
           <p className="text-ink-2 text-sm mb-6">
             16+ production storefronts — full builds, enterprise multi-market delivery, Hyvä migrations
-            (HUBER SE: Adobe Commerce headless → Magento Open Source) and long-term support. Also{" "}
+            (e.g. Adobe Commerce headless → Magento Open Source + Hyvä) and long-term support. Also{" "}
             <a href="https://www.claspwell.com/" className="text-accent underline underline-offset-4" target="_blank" rel="noopener noreferrer">Claspwell</a>
             , my catalog-aware Magento / Hyvä AI assistant.
           </p>
@@ -242,7 +242,7 @@ export function MagentoHyvaSupportPage() {
             <PrefetchLink href={ROUTES.caseStudies} className="text-accent underline underline-offset-4 hover:text-accent">
               full portfolio
             </PrefetchLink>{" "}
-            for React / Next.js, Shopify and in-depth case studies (HUBER SE, Claspwell, Glasy, HRK).
+            for React / Next.js, Shopify and in-depth case studies (HUBER SE, Duehint, Claspwell, Glasy, HRK).
           </p>
         </GlassCard>
         <ProjectsGridLazy

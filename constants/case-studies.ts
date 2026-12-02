@@ -156,8 +156,8 @@ export const detailedCaseStudies: CaseStudy[] = [
       {
         title: "Product & architecture",
         items: [
-          "Designed the product story: category-first Magento discovery, three-tier AI routing, Hyvä-ready widget, per-store isolation, EU hosting, high-touch install.",
-          "Split the system into a thin Magento module, Alpine.js widget, and Node/Fastify backend with PostgreSQL and Redis.",
+          "Designed the product story: category-first Magento discovery, Postgres catalog sync, SQL/keyword search, lightweight LLM intent routing, Hyvä-ready widget, per-store isolation, EU hosting, high-touch install.",
+          "Split the system into a thin Magento module, Alpine.js widget, and Node/Fastify backend with PostgreSQL (no vector DB / RAG).",
         ],
       },
       {
@@ -171,7 +171,7 @@ export const detailedCaseStudies: CaseStudy[] = [
         title: "Magento / Hyvä integration",
         items: [
           "Magento 2 module plus Alpine widget scoped by verified store_id, origin allow-list and session JWT after captcha.",
-          "Catalog sync so replies use real SKUs, attributes and availability instead of crawled HTML.",
+          "Postgres catalog sync and SQL/keyword search so replies use real SKUs, attributes and availability instead of crawled HTML.",
         ],
       },
     ],
@@ -200,6 +200,66 @@ export const detailedCaseStudies: CaseStudy[] = [
         caption: "Per-store Magento plans shipped on the same Next.js + Payload stack.",
       },
     ],
+  },
+  {
+    slug: "duehint-b2b-saas",
+    title: "Duehint — invoice follow-up automation for freelancers and small businesses",
+    client: "Duehint",
+    industry: "Commercial B2B SaaS",
+    projectType: "Founder-built product — live in production",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Authentication",
+      "Production deployment",
+    ],
+    collaboration: "Solo builder — end-to-end product ownership",
+    year: "2025–2026",
+    lang: "en",
+    liveUrl: "https://duehint.com/",
+    summary:
+      "Commercial B2B SaaS in production: helps freelancers and small businesses automate invoice follow-ups and payment reminders. Built end-to-end by Mikki — product design, frontend, backend, database, auth, landing page, and production deployment.",
+    startingPoint:
+      "Freelancers and small businesses often chase late payments manually. The product needed a focused workflow for polite, timed invoice reminders without layering on a full accounting suite.",
+    whatIDid: [
+      {
+        title: "Product & UX",
+        items: [
+          "Defined the reminder workflow and landing narrative for freelancers and small businesses.",
+          "Designed and implemented the marketing site and in-app flows for onboarding and day-to-day use.",
+        ],
+      },
+      {
+        title: "Full-stack delivery",
+        items: [
+          "Built the frontend in React / Next.js with TypeScript.",
+          "Implemented backend APIs, PostgreSQL schema, and authentication for secure multi-user access.",
+        ],
+      },
+      {
+        title: "Production",
+        items: [
+          "Deployed and operate Duehint in production at duehint.com.",
+          "Owned the release path from database and auth through to the public landing page.",
+        ],
+      },
+    ],
+    outcome:
+      "A live B2B SaaS product that automates invoice follow-ups and payment reminders — shipped and maintained as sole builder, with no invented growth or revenue metrics on this portfolio.",
+    metrics: [
+      { label: "Status", after: "Live in production" },
+      { label: "Audience", after: "Freelancers & small businesses" },
+      { label: "Scope", after: "Reminders, follow-ups, landing + app" },
+      { label: "Ownership", after: "Design → deploy (solo)" },
+    ],
+    myRole:
+      "Solo founder and engineer: product design, Next.js frontend, backend, PostgreSQL database, auth, landing page, and production deployment.",
+    seoTitle: "Duehint Case Study — B2B Invoice Reminder SaaS | Mykola Rudnev",
+    seoDescription:
+      "Duehint — commercial B2B SaaS for automated invoice follow-ups and payment reminders. End-to-end build: Next.js, backend, database, auth, and production deployment.",
   },
   {
     slug: "pixel25-shopify-garage",

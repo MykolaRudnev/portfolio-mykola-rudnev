@@ -21,7 +21,7 @@ const Skills = lazy(() => import("@/components/Skills"))
 
 const FIT_CASES = [
   "Product teams needing a reliable front-end developer",
-  "Shipped product work (Claspwell — Next.js, CMS, API, Magento widget)",
+  "Shipped product work (Duehint & Claspwell — Next.js, backend, CMS/API, production deploy)",
   "Migration work from legacy frontends",
   "Design-to-code implementation from Figma",
   "Performance and Core Web Vitals improvements",
@@ -34,8 +34,8 @@ export function FrontendDeveloperPage() {
   return (
     <>
       <PageHeader
-        title="Hire a Senior Front-End Engineer"
-        subtitle="React, Next.js, TypeScript — the front-end developer to hire for product UI, e-commerce, and a shipped Next.js product (Claspwell). Remote B2B, EU."
+        title="Hire a Lead Full Stack Developer"
+        subtitle="React, Next.js, TypeScript — the front-end developer to hire for product UI, e-commerce, and shipped products (Duehint, Claspwell). Remote B2B, EU."
       >
         <div className="flex flex-wrap justify-center gap-4">
           <CtaButton href={BOOKING_URL} event="cta_book_call">

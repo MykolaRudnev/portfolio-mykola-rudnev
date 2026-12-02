@@ -106,7 +106,7 @@ function ContactLinks() {
       </li>
       <li>
         <a
-          href="https://www.linkedin.com/in/mykola-r-1525a5145/"
+          href="https://www.linkedin.com/in/mykola-rudnev/"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-3 p-4 rounded-xl bg-paper-2 border border-rule hover:border-accent hover:text-accent transition-colors"

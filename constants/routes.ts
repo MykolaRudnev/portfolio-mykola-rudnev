@@ -34,30 +34,30 @@ export interface PageSeoMeta {
 export const PAGE_SEO: PageSeoMeta[] = [
   {
     path: ROUTES.home,
-    title: "Mykola Rudnev | Hire a Senior Front-End Engineer — React, Next.js, Magento 2 / Hyvä",
+    title: "Mykola Rudnev | Lead Full Stack Developer — React, Next.js, Magento 2 / Hyvä",
     description:
-      "Hire Mykola Rudnev — senior front-end engineer for React / Next.js product teams and Magento 2 / Hyvä storefronts. Remote B2B, EU. HUBER SE Hyvä rebuild, Claspwell, case studies.",
+      "Hire Mykola Rudnev — Lead Full Stack Developer for React / Next.js product teams and Magento 2 / Hyvä storefronts. Remote B2B, EU. HUBER SE Hyvä rebuild, Duehint, Claspwell, case studies.",
     lang: "en",
   },
   {
     path: ROUTES.about,
-    title: "Who is Mykola Rudnev? | Senior Front-End Engineer to Hire",
+    title: "Who is Mykola Rudnev? | Lead Full Stack Developer",
     description:
-      "Mykola Rudnev is a senior front-end engineer in Lublin, Poland. Hire him for React, Next.js, TypeScript, Magento 2 / Hyvä and Shopify — remote B2B with English- and Polish-speaking teams across the EU.",
+      "Mykola Rudnev is a Lead Full Stack Developer in Lublin, Poland. Hire him for React, Next.js, TypeScript, Magento 2 / Hyvä, Shopify and Node.js — remote B2B with English- and Polish-speaking teams across the EU.",
     lang: "en",
   },
   {
     path: ROUTES.frontendDeveloper,
-    title: "Hire a Senior Front-End Developer (React / Next.js) | Mykola Rudnev",
+    title: "Hire a Lead Full Stack Developer (React / Next.js) | Mykola Rudnev",
     description:
-      "Need to hire a senior front-end developer? Mykola Rudnev ships React, Next.js, TypeScript and e-commerce UIs — plus Claspwell, a production Next.js product. Available for B2B / remote EU roles.",
+      "Need to hire a lead full stack developer? Mykola Rudnev ships React, Next.js, TypeScript and e-commerce UIs — plus Duehint and Claspwell, production products. Available for B2B / remote EU roles.",
     lang: "en",
   },
   {
     path: ROUTES.magentoSupport,
     title: "Hire a Magento 2 / Hyvä Frontend Developer | Mykola Rudnev",
     description:
-      "Hire a Magento 2 / Hyvä frontend developer directly: Hyvä migrations (HUBER SE, Lighthouse 99–100 on catalog), checkout/CMS, Core Web Vitals, ongoing support. No agency layers.",
+      "Hire a Magento 2 / Hyvä frontend developer directly: Hyvä migrations (Lighthouse 99–100 on catalog), checkout/CMS, Core Web Vitals, technical SEO, ongoing support. No agency layers.",
     lang: "en",
   },
   {
@@ -78,14 +78,14 @@ export const PAGE_SEO: PageSeoMeta[] = [
     path: ROUTES.caseStudies,
     title: "Case Studies & Projects | Mykola Rudnev",
     description:
-      "Magento 2, Hyvä, Shopify, React and Next.js projects with measurable outcomes — HUBER SE Lighthouse 99, Claspwell, Glasy, HRK and more.",
+      "Magento 2, Hyvä, Shopify, React and Next.js projects with measurable outcomes — HUBER SE Hyvä, Duehint, Claspwell, Glasy, HRK and more.",
     lang: "en",
   },
   {
     path: ROUTES.contact,
     title: "Contact | Mykola Rudnev",
     description:
-      "Get in touch to hire Mykola Rudnev — B2B senior front-end roles, Magento 2 / Hyvä support, or a general question.",
+      "Get in touch to hire Mykola Rudnev — B2B lead full stack roles, Magento 2 / Hyvä support, or a general question.",
     lang: "en",
   },
 ]
