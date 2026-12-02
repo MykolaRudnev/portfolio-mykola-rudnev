@@ -28,8 +28,8 @@ describe("routing constants", () => {
 })
 
 describe("case studies", () => {
-  it("includes sixteen published case studies with required sections", () => {
-    expect(detailedCaseStudies).toHaveLength(16)
+  it("includes seventeen published case studies with required sections", () => {
+    expect(detailedCaseStudies).toHaveLength(17)
     for (const study of detailedCaseStudies) {
       expect(study.slug).toBeTruthy()
       expect(study.startingPoint.length).toBeGreaterThan(20)
@@ -41,7 +41,8 @@ describe("case studies", () => {
 
   it("resolves case study by slug", () => {
     expect(getCaseStudyBySlug("hrk-seo-growth")?.client).toBe("HRK")
-    expect(getCaseStudyBySlug("huber-se-hyva-migration")?.client).toBe("HUBER SE")
+    expect(getCaseStudyBySlug("european-b2b-hyva-migration")?.client).toBe("European B2B manufacturer")
+    expect(getCaseStudyBySlug("duehint-b2b-saas")?.client).toBe("Duehint")
     expect(getCaseStudyBySlug("claspwell-magento-ai")?.client).toBe("Claspwell")
     expect(getCaseStudyBySlug("unknown")).toBeUndefined()
   })

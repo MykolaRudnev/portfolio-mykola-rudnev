@@ -36,7 +36,7 @@ export default function Footer() {
             <FaGithub size={20} aria-hidden />
           </a>
           <a
-            href="https://www.linkedin.com/in/mykola-r-1525a5145/"
+            href="https://www.linkedin.com/in/mykola-rudnev/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn profile"

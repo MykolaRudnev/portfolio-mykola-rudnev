@@ -32,7 +32,7 @@ describe("English-only UI", () => {
     }
   })
 
-  it("lists 29 portfolio projects in constants", () => {
-    expect(projects).toHaveLength(29)
+  it("lists 30 portfolio projects in constants", () => {
+    expect(projects).toHaveLength(30)
   })
 })
