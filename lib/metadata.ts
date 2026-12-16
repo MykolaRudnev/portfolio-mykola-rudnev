@@ -2,7 +2,12 @@ import type { Metadata } from "next"
 import { SITE_URL, PAGE_SEO, ROUTES } from "@/constants/routes"
 import { getCaseStudyBySlug } from "@/constants/case-studies"
 
-const DEFAULT_OG_IMAGE = "/images/og-image-v2.png"
+const PORTFOLIO_IMAGE = {
+  url: `${SITE_URL}/images/portfolio-preview-blue-v3.png`,
+  width: 1200,
+  height: 630,
+  alt: "Mykola Rudnev, e-commerce and full-stack development. Blue storefront illustration.",
+}
 
 export function buildPageMetadata({
   title,
@@ -63,20 +68,13 @@ export function buildPageMetadata({
       description,
       siteName: "Mykola Rudnev Portfolio",
       locale: "en_US",
-      images: [
-        {
-          url: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
-          width: 1200,
-          height: 630,
-          alt: "Mykola Rudnev — Lead Full Stack Developer Portfolio",
-        },
-      ],
+      images: [PORTFOLIO_IMAGE],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [`${SITE_URL}${DEFAULT_OG_IMAGE}`],
+      images: [PORTFOLIO_IMAGE],
     },
   }
 }

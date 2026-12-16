@@ -30,3 +30,22 @@ describe("metadata", () => {
     }
   })
 })
+
+describe("portfolio link previews", () => {
+  it.each([
+    ROUTES.home,
+    ROUTES.about,
+    ROUTES.caseStudies,
+    ROUTES.contact,
+  ])("shares the blue image with dimensions and alt text on %s", (path) => {
+    const expected = {
+      url: "https://www.mrudnev.com/images/portfolio-preview-blue-v3.png",
+      width: 1200,
+      height: 630,
+      alt: expect.stringMatching(/Mykola Rudnev.*blue storefront/i),
+    }
+    const meta = getMetadataForPath(path)
+    expect(meta.openGraph?.images).toEqual([expected])
+    expect(meta.twitter?.images).toEqual([expected])
+  })
+})

@@ -20,6 +20,10 @@ const manrope = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   ...getMetadataForPath(ROUTES.home),
+  icons: {
+    icon: { url: "/images/portfolio-mark-v3.svg", type: "image/svg+xml" },
+    apple: { url: "/images/portfolio-touch-v3.png", sizes: "180x180" },
+  },
   verification: {
     google: "KKQ-tlyd6OxMLIEsi7OzSwUcX_7PDCs-nwvgwEHGI4U",
   },
@@ -33,8 +37,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           name="google-site-verification"
           content="KKQ-tlyd6OxMLIEsi7OzSwUcX_7PDCs-nwvgwEHGI4U"
         />
-        <link rel="icon" href="/images/favicon.ico" />
-        <link rel="apple-touch-icon" href="/images/mrudnev-avatar.png" />
         <JsonLdScript data={[personJsonLd, websiteJsonLd]} />
       </head>
       <body className="font-sans antialiased">
