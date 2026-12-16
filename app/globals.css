@@ -1,23 +1,12 @@
-/* Hallmark · genre: editorial · macrostructure: Portfolio Grid · theme: Atelier · design-system: design.md · designed-as-app */
 @import "tailwindcss";
+@import "../tokens.css";
 
-@theme {
-  --font-sans: var(--font-inter), "Inter", sans-serif;
-  --font-display: var(--font-fraunces), "Iowan Old Style", Palatino, serif;
-  --color-paper: oklch(94.5% 0.028 88);
-  --color-paper-2: oklch(91.5% 0.032 86);
-  --color-paper-3: oklch(88.5% 0.034 84);
-  --color-sheet: oklch(97.2% 0.016 92);
-  --color-ink: oklch(26% 0.028 55);
-  --color-ink-2: oklch(42% 0.022 58);
-  --color-rule: oklch(83% 0.026 80);
-  --color-accent: oklch(40% 0.095 42);
-  --color-accent-ink: oklch(97% 0.016 90);
-  --color-focus: oklch(46% 0.11 42);
-  --color-glass-100: oklch(91.5% 0.032 86);
-  --color-glass-200: oklch(97.2% 0.016 92);
-  --color-glass-300: oklch(88.5% 0.034 84);
-  --color-glass-border: oklch(83% 0.026 80);
+*,
+*::before,
+*::after {
+  border-radius: 0;
+  border-width: 0;
+  box-shadow: none;
 }
 
 html,
@@ -27,6 +16,7 @@ body {
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
   background: var(--color-paper);
   color: var(--color-ink);
 }
@@ -34,25 +24,41 @@ html {
 body {
   background: var(--color-paper);
   color: var(--color-ink);
-  font-family: var(--font-body, var(--font-inter)), Inter, sans-serif;
+  font-family: var(--font-sans);
 }
 
-h1,
-h2,
-h3 {
-  font-family: var(--font-display), "Iowan Old Style", Palatino, serif;
-  font-style: normal;
-  font-weight: 560;
-  letter-spacing: -0.02em;
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 740;
+    letter-spacing: -0.037em;
+  }
 }
 
 a:focus-visible,
+summary:focus-visible,
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
 select:focus-visible {
   outline: 2px solid var(--color-focus);
   outline-offset: 3px;
+}
+
+input:not([type="checkbox"]), textarea, select {
+  background-color: #dfebff;
+}
+
+a, button, summary {
+  touch-action: manipulation;
+}
+
+button:not(:disabled), summary {
+  cursor: pointer;
+}
+
+p {
+  text-wrap: pretty;
 }
 
 .no-scrollbar::-webkit-scrollbar {
@@ -72,7 +78,6 @@ select:focus-visible {
   background: var(--color-ink);
   color: var(--color-accent-ink);
   font-weight: 600;
-  border-radius: 0.5rem;
 }
 
 .skip-link:focus {
@@ -89,4 +94,20 @@ select:focus-visible {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .store-plane,
+  .data-plane {
+    animation: assemble 750ms cubic-bezier(0.2, 0.75, 0.3, 1) both;
+  }
+
+  .store-plane {
+    animation-delay: 80ms;
+  }
+}
+
+@keyframes assemble {
+  from { transform: translateY(36px); }
+  to { transform: translateY(0); }
 }

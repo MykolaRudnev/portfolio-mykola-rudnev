@@ -1,12 +1,11 @@
 import { Suspense } from "react"
 import { PageHeader } from "@/components/ui/PageHeader"
 import GlassCard from "@/components/ui/GlassCard"
-import { CtaButton } from "@/components/ui/CtaButton"
 import { ContactForm } from "@/components/forms/ContactForm"
 import { PAGE_CONTENT_CLASS } from "@/components/ui/page-container"
 import { Providers } from "@/app/providers"
 import { SectionSkeleton } from "@/components/ui/PageSkeleton"
-import { FaEnvelope, FaPhoneAlt, FaLinkedin, FaArrowDown, FaCalendarAlt } from "react-icons/fa"
+import { FaEnvelope, FaPhoneAlt, FaLinkedin, FaCalendarAlt } from "react-icons/fa"
 import { BOOKING_URL } from "@/constants/routes"
 
 const CONTACT_FORM_ID = "contact-form"
@@ -16,38 +15,20 @@ export function ContactPage() {
     <>
       <PageHeader
         title="Contact"
-        subtitle="Hiring, Magento / Hyvä support, or a general question — use the form below to send a message."
-      >
-        <CtaButton href={`#${CONTACT_FORM_ID}`} event="cta_send_brief">
-          <FaArrowDown className="text-sm" aria-hidden />
-          Go to contact form
-        </CtaButton>
-      </PageHeader>
+        subtitle="Tell me what you need, from a page speed audit to a new storefront. Please leave customer data and credentials out of your message."
+      />
 
       <section className={`pb-24 ${PAGE_CONTENT_CLASS}`}>
-        <GlassCard className="p-6 md:p-8 mb-10 border border-accent/25">
-          <p className="text-ink-2 text-base md:text-lg leading-relaxed text-center max-w-3xl mx-auto">
-            The fastest way to reach me is the{" "}
-            <a
-              href={`#${CONTACT_FORM_ID}`}
-              className="text-accent font-medium hover:underline underline-offset-4"
-            >
-              contact form on this page
-            </a>
-            . Choose your inquiry type, add a short message, and I will get back to you by email.
-          </p>
-        </GlassCard>
-
         <div
           id={CONTACT_FORM_ID}
-          className="scroll-mt-28 grid lg:grid-cols-5 gap-10 lg:gap-12 items-start"
+          className="scroll-mt-6 grid lg:grid-cols-5 gap-10 lg:gap-12 items-start"
         >
           <div className="lg:col-span-3">
             <h2 className="text-2xl font-bold mb-2">Send a message</h2>
             <p className="text-ink-2 text-sm mb-6">
-              All fields marked without “optional” are required.
+              Fields marked “optional” can be left blank.
             </p>
-            <GlassCard className="p-8 md:p-10 lg:p-12">
+            <GlassCard className="p-4 sm:p-8 lg:p-10">
               <Providers>
                 <Suspense fallback={<SectionSkeleton />}>
                   <ContactForm size="large" />

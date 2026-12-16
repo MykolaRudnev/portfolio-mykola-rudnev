@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { Fraunces, Inter } from "next/font/google"
+import localFont from "next/font/local"
 import Script from "next/script"
 import Navbar from "@/components/Navbar"
 import { BackToTop } from "@/components/ui/BackToTop"
@@ -10,16 +10,11 @@ import { getMetadataForPath } from "@/lib/metadata"
 import { ROUTES, SITE_URL } from "@/constants/routes"
 import "./globals.css"
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
+const manrope = localFont({
+  src: "./fonts/manrope-latin.woff2",
+  variable: "--font-manrope",
   display: "swap",
-})
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-fraunces",
-  display: "swap",
+  weight: "200 800",
 })
 
 export const metadata: Metadata = {
@@ -32,7 +27,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${fraunces.variable} scroll-smooth`}>
+    <html lang="en" className={manrope.variable}>
       <head>
         <meta
           name="google-site-verification"

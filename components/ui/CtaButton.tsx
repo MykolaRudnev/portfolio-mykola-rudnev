@@ -23,11 +23,11 @@ export function CtaButton({
   className = "",
 }: CtaButtonProps) {
   const base =
-    "inline-flex items-center justify-center gap-2 px-8 py-3 rounded-full font-semibold transition-colors duration-200"
+    "inline-flex items-center justify-center gap-2 px-6 py-3.5 font-bold transition-colors duration-200"
   const styles =
     variant === "primary"
-      ? "bg-ink text-paper hover:bg-ink/85"
-      : "bg-sheet border border-rule text-ink hover:bg-paper-2"
+      ? "bg-accent text-paper hover:bg-ink"
+      : "bg-paper-2 text-ink hover:bg-paper-3"
 
   function handleClick() {
     if (event) trackEvent(event)

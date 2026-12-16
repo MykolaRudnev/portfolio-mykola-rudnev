@@ -34,9 +34,9 @@ export interface PageSeoMeta {
 export const PAGE_SEO: PageSeoMeta[] = [
   {
     path: ROUTES.home,
-    title: "Mykola Rudnev | Lead Full Stack Developer — React, Next.js, Magento 2 / Hyvä",
+    title: "Mykola Rudnev | E-commerce & Full Stack Developer",
     description:
-      "Hire Mykola Rudnev — Lead Full Stack Developer for React / Next.js product teams and Magento 2 / Hyvä storefronts. Remote B2B, EU. HUBER SE Hyvä rebuild, Duehint, Claspwell, case studies.",
+      "I build Magento, Hyvä and Shopify stores, fix slow pages and technical SEO, and develop tools for sales teams. Explore my work at HUBER SE and my own products.",
     lang: "en",
   },
   {

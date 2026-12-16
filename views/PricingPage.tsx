@@ -15,7 +15,6 @@ const MODELS = [
     description: "Focused delivery: a clear scope over 1–4 weeks.",
     bestFor: "New section, PLP/PDP refactor, mobile improvements",
     includes: ["Fixed scope", "Regular demos", "Staging/production rollout"],
-    highlighted: true,
   },
   {
     name: "Ongoing support",
@@ -44,7 +43,7 @@ export function PricingPage() {
         {MODELS.map((model) => (
           <GlassCard
             key={model.name}
-            className={`p-8 flex flex-col ${model.highlighted ? "ring-2 ring-accent/50" : ""}`}
+            className="p-8 flex flex-col"
             hoverEffect
           >
             <h2 className="text-xl font-bold mb-2">{model.name}</h2>
@@ -59,11 +58,21 @@ export function PricingPage() {
         ))}
       </section>
 
-      <section className="w-full min-w-0 px-6 py-12 max-w-4xl mx-auto overflow-x-auto">
+      <section className="w-full min-w-0 px-6 py-12 max-w-4xl mx-auto">
         <h2 className="text-xl font-bold mb-6 text-center">Comparison</h2>
-        <table className="w-full text-sm text-left border-collapse">
+        <dl className="space-y-6 sm:hidden">
+          {COMPARISON.map(({ feature, audit, sprint, support }) => (
+            <div key={feature}>
+              <dt className="mb-1 font-bold">{feature}</dt>
+              <dd>Audit: {audit}</dd>
+              <dd>Sprint: {sprint}</dd>
+              <dd>Ongoing support: {support}</dd>
+            </div>
+          ))}
+        </dl>
+        <table className="hidden w-full text-sm text-left sm:table">
           <thead>
-            <tr className="border-b border-rule">
+            <tr className="odd:bg-sheet">
               <th className="py-3 pr-4 text-ink-2"> </th>
               <th className="py-3 px-4">Audit</th>
               <th className="py-3 px-4">Sprint</th>
@@ -72,7 +81,7 @@ export function PricingPage() {
           </thead>
           <tbody>
             {COMPARISON.map((row) => (
-              <tr key={row.feature} className="border-b border-rule">
+              <tr key={row.feature} className="odd:bg-sheet">
                 <td className="py-3 pr-4 text-ink-2">{row.feature}</td>
                 <td className="py-3 px-4">{row.audit}</td>
                 <td className="py-3 px-4">{row.sprint}</td>

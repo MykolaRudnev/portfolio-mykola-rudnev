@@ -1,56 +1,18 @@
-# Design — Mykola Rudnev portfolio
+# Mykola Rudnev portfolio
 
-Locked visual system. Pages share it. Copy, routes, and section order stay as they are.
+This is a working portfolio for store owners and product teams. It helps them
+decide whether their problem matches a service, check the evidence and get in
+touch. A second path leads to products they can try or ask about.
 
-## Genre
+## Visual language
 
-editorial
-
-## Macrostructure family
-
-- Marketing pages: Portfolio Grid — existing section order, paper cards, hairline rules
-- Content pages: same type, colour, and buttons
-
-## Theme
-
-Warm cream paper, warm ink, one rust accent. No gradients, no glass, no pure black or pure white.
-
-- `--color-paper` oklch(94.5% 0.028 88)
-- `--color-paper-2` oklch(91.5% 0.032 86)
-- `--color-ink` oklch(26% 0.028 55)
-- `--color-ink-2` oklch(42% 0.022 58)
-- `--color-rule` oklch(83% 0.026 80)
-- `--color-accent` oklch(40% 0.095 42)
-- `--color-focus` oklch(46% 0.11 42)
-
-## Typography
-
-- Display: Fraunces, weight 560, roman. Headings only.
-- Body: Inter, weight 400.
-- Display tracking: -0.02em
-
-## Spacing
-
-Existing Tailwind spacing. Named tokens live in `tokens.css`.
-
-## Motion
-
-- Easing: `--ease-out` cubic-bezier(0.16, 1, 0.3, 1)
-- Reveal: the existing short fade on the home hero only
-- Reduced motion: opacity only, already in `app/globals.css`
-
-## Microinteractions stance
-
-- Quiet hover: background or border shift, no scale, no glow
-- Focus ring is instant, `--color-focus`
-
-## CTA voice
-
-- Primary: ink fill, cream label, pill
-- Secondary: hairline border, ink label
-
-## What pages MUST share
-
-- Cream paper, warm ink, rust accent
-- Fraunces headings, Inter body
-- The same primary and secondary buttons
+- White canvas, ink text, cobalt actions. Use the tokens in tokens.css.
+- Separate sections with space or a solid change of background. No borders,
+  rounded corners, glass, drop shadows or gradients. Keep keyboard focus visible.
+- Manrope variable font, locally served. Short, left-aligned lines on the home
+  page. Allow the desktop composition to stack without squeezing type on phones.
+- The exploded storefront shows the product page, data and shipping layers.
+  Only its initial assembly moves. Respect reduced motion.
+- Show a dated lab result with the page measured, not an implied revenue gain.
+- Products have stable section IDs. Never publish a private repository or
+  temporary preview as a customer-facing product URL.

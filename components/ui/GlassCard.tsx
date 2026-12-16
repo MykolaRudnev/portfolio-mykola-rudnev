@@ -8,7 +8,7 @@ export function GlassCard({ children, className = "", hoverEffect = false }: Gla
   const hoverClass = hoverEffect ? "transition-colors duration-200 hover:bg-paper-2" : ""
 
   return (
-    <div className={`rounded-xl border border-rule bg-sheet text-ink ${hoverClass} ${className}`}>
+    <div className={`bg-sheet text-ink ${hoverClass} ${className}`}>
       {children}
     </div>
   )
