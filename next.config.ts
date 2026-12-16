@@ -1,4 +1,5 @@
 import type { NextConfig } from "next"
+import { LEGACY_REDIRECTS } from "./constants/routes"
 
 const securityHeaders = [
   {
@@ -33,6 +34,13 @@ const nextConfig: NextConfig = {
       dynamic: 30,
       static: 180,
     },
+  },
+  async redirects() {
+    return LEGACY_REDIRECTS.map(([source, destination]) => ({
+      source,
+      destination,
+      permanent: true,
+    }))
   },
   async headers() {
     return [

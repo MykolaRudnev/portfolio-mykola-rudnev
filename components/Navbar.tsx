@@ -7,11 +7,9 @@ import { FiMenu, FiX } from "react-icons/fi"
 import { ROUTES } from "@/constants/routes"
 
 const navItems = [
-  { label: "Services", path: "/#services" },
   { label: "Case studies", path: ROUTES.caseStudies },
   { label: "Products", path: "/#products" },
   { label: "About", path: ROUTES.about },
-  { label: "Pricing", path: ROUTES.pricing },
 ]
 
 export default function Navbar() {

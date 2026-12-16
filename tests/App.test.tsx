@@ -1,27 +1,30 @@
 import { describe, it, expect } from "vitest"
-import { render, screen } from "@testing-library/react"
+import { fireEvent, render, screen, within } from "@testing-library/react"
 import { AudienceRouter } from "@/views/AudienceRouter"
 import { ROUTES } from "@/constants/routes"
 
 describe("Portfolio homepage", () => {
-  it("keeps hiring and support paths alongside services and proof", () => {
+  it("shows relevant expertise and personal work without sales navigation", () => {
     render(<AudienceRouter />)
 
     expect(screen.getByText("Mykola Rudnev")).toBeInTheDocument()
     expect(screen.getByRole("heading", { name: "Technical SEO" })).toBeInTheDocument()
-    expect(screen.getByRole("link", { name: /React and Next.js/ })).toHaveAttribute("href", ROUTES.frontendDeveloper)
-    expect(screen.getByRole("link", { name: /Magento 2/ })).toHaveAttribute("href", ROUTES.magentoSupport)
-    expect(screen.getByRole("link", { name: /Read the case study/ })).toHaveAttribute(
-      "href", ROUTES.caseStudyDetail("huber-se-hyva-migration")
-    )
+    expect(screen.queryByRole("link", { name: /pricing|quote|book a call/i })).toBeNull()
+    expect(screen.getByRole("link", { name: "See all projects" })).toHaveAttribute("href", ROUTES.caseStudies)
+    expect(screen.getByRole("link", { name: "How I built Duehint" })).toHaveAttribute("href", ROUTES.caseStudyDetail("duehint-b2b-saas"))
+    expect(screen.getByRole("heading", { name: "ImportCheck" })).toBeInTheDocument()
   })
 
-  it("provides direct product anchors and no temporary hosted links", () => {
-    const { container } = render(<AudienceRouter />)
-    expect(screen.getByRole("link", { name: "ImportCheck" })).toHaveAttribute("href", "#importcheck")
-    expect(screen.getByRole("link", { name: "Visit Duehint" })).toHaveAttribute("href", "https://duehint.com/")
-    expect(screen.getByRole("link", { name: "Visit Claspwell" })).toHaveAttribute("href", "https://www.claspwell.com/")
-    expect(screen.getByRole("link", { name: "Request a sample" })).toHaveAttribute("href", "/contact#contact-form")
-    expect(container.querySelector('a[href*="chatgpt"]')).toBeNull()
+  it("manually switches between HUBER SE, Claspwell and HRK with working case links", () => {
+    render(<AudienceRouter />)
+    const work = within(screen.getByRole("region", { name: "Selected work" }))
+    expect(work.getByRole("heading", { name: "HUBER SE" })).toBeInTheDocument()
+    fireEvent.click(work.getByRole("button", { name: "Next project" }))
+    expect(work.getByRole("button", { name: "Claspwell" })).toHaveAttribute("aria-pressed", "true")
+    expect(work.getByRole("link", { name: "Read the Claspwell case study" })).toHaveAttribute("href", ROUTES.caseStudyDetail("claspwell-magento-ai"))
+    fireEvent.click(work.getByRole("button", { name: "HRK" }))
+    expect(work.getByRole("link", { name: "Read the HRK case study" })).toHaveAttribute("href", ROUTES.caseStudyDetail("hrk-seo-growth"))
+    fireEvent.click(work.getByRole("button", { name: "Next project" }))
+    expect(work.getByRole("heading", { name: "HUBER SE" })).toBeInTheDocument()
   })
 })

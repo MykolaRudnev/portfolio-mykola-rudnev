@@ -1,8 +1,6 @@
 import Link from "next/link"
 import { FiArrowRight } from "react-icons/fi"
 import { Storefront } from "@/components/Storefront"
-import { CtaButton } from "@/components/ui/CtaButton"
-import { ROUTES } from "@/constants/routes"
 import { HomeBelowFold } from "@/views/HomeBelowFold"
 
 export function AudienceRouter() {
@@ -17,16 +15,11 @@ export function AudienceRouter() {
           </h1>
           <p className="mt-7 max-w-[31rem] text-lg leading-relaxed text-ink-2 sm:text-xl">
             I’m <strong className="text-ink">Mykola Rudnev</strong>, a full-stack developer in Poland.
-            I speed up Magento and Shopify stores, fix indexing issues and simplify checkout.
+            My work includes storefront redesigns, faster product pages, technical SEO and checkout on Magento and Shopify.
           </p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-3">
-            <CtaButton to={ROUTES.contact + "#contact-form"} event="cta_send_brief">
-              Discuss a project <FiArrowRight aria-hidden />
-            </CtaButton>
-            <Link href="#work" className="py-3 font-bold hover:text-accent">
-              See my work
-            </Link>
-          </div>
+          <Link href="#work" className="mt-8 inline-flex min-h-12 items-center gap-2 bg-accent px-6 py-3.5 font-bold text-white hover:bg-ink">
+            See my work <FiArrowRight aria-hidden />
+          </Link>
         </div>
         <Storefront />
       </section>

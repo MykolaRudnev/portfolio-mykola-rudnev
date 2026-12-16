@@ -1,8 +1,6 @@
 # Mykola Rudnev portfolio
 
-This is a working portfolio for store owners and product teams. It helps them
-decide whether their problem matches a service, check the evidence and get in
-touch. A second path leads to products they can try or ask about.
+This is a working portfolio for hiring teams and peers. It shows what Mykola worked on, how he built it, and how to get in touch. Products are documented as projects, not offers.
 
 ## Visual language
 

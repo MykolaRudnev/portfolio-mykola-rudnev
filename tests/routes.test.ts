@@ -1,18 +1,12 @@
 import { describe, it, expect } from "vitest"
-import { ALL_ROUTES, PAGE_SEO, ROUTES, getPageSeo } from "../constants/routes"
+import { ALL_ROUTES, LEGACY_REDIRECTS, PAGE_SEO, ROUTES, getPageSeo } from "../constants/routes"
 import { detailedCaseStudies, getCaseStudyBySlug } from "../constants/case-studies"
 
 describe("routing constants", () => {
-  it("defines all 8 primary routes plus case study pattern", () => {
-    expect(ALL_ROUTES).toHaveLength(8)
-    expect(ALL_ROUTES).toContain(ROUTES.home)
-    expect(ALL_ROUTES).toContain(ROUTES.about)
-    expect(ALL_ROUTES).toContain(ROUTES.frontendDeveloper)
-    expect(ALL_ROUTES).toContain(ROUTES.magentoSupport)
-    expect(ALL_ROUTES).toContain(ROUTES.pricing)
-    expect(ALL_ROUTES).toContain(ROUTES.emergencySupport)
-    expect(ALL_ROUTES).toContain(ROUTES.caseStudies)
-    expect(ALL_ROUTES).toContain(ROUTES.contact)
+  it("indexes only personal portfolio pages", () => {
+    expect(ALL_ROUTES).toEqual(["/", "/about", "/case-studies", "/contact"])
+    expect(LEGACY_REDIRECTS).toContainEqual([ROUTES.pricing, ROUTES.contact])
+    expect(LEGACY_REDIRECTS).toContainEqual([ROUTES.magentoSupport, "/#expertise"])
   })
 
   it("has unique SEO meta per static page", () => {

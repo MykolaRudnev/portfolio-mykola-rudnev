@@ -46,7 +46,6 @@ export const personJsonLd = {
   knowsLanguage: ["en", "pl", "uk", "ru"],
   knowsAbout: [
     "Lead Full Stack Development",
-    "Hire Lead Full Stack Developer",
     "React.js",
     "Next.js",
     "TypeScript",
@@ -69,7 +68,7 @@ export const websiteJsonLd = {
   url: `${SITE_URL}/`,
   inLanguage: "en",
   description:
-    "Hire Mykola Rudnev for lead full stack work: React, Next.js, TypeScript, Magento 2 / Hyvä, Shopify, Node.js. Remote B2B, EU.",
+    "Personal portfolio of Mykola Rudnev, with selected case studies and independent products.",
   author: { "@id": PERSON_ID },
   about: { "@id": PERSON_ID },
 }

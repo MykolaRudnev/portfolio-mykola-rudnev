@@ -23,13 +23,11 @@ export function buildPageMetadata({
     keywords: [
       "Mykola Rudnev",
       "Mykola Rudniev",
-      "hire lead full stack developer",
       "Lead Full Stack Developer",
       "React",
       "Next.js",
       "TypeScript",
       "Magento 2 Hyvä developer",
-      "hire Magento 2 frontend developer",
       "Hyvä theme developer",
       "Shopify",
       "Core Web Vitals",

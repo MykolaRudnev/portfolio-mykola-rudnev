@@ -1,52 +1,30 @@
+import Link from "next/link"
+import { FiArrowRight, FiDownload } from "react-icons/fi"
 import { PageHeader } from "@/components/ui/PageHeader"
-import { CtaButton } from "@/components/ui/CtaButton"
-import GlassCard from "@/components/ui/GlassCard"
-import { FaqSection } from "@/components/seo/FaqSection"
 import { PAGE_CONTENT_CLASS } from "@/components/ui/page-container"
-import { BOOKING_URL, ROUTES } from "@/constants/routes"
-import { ABOUT_FAQ } from "@/constants/faq"
+import { ROUTES } from "@/constants/routes"
 
 export function AboutPage() {
   return (
     <>
-      <PageHeader
-        title="Who is Mykola Rudnev?"
-        subtitle="Lead Full Stack Developer — React • Next.js • TypeScript • Magento 2 / Hyvä • Shopify • Node.js. Remote B2B, EU."
-      >
-        <div className="flex flex-wrap justify-center gap-4">
-          <CtaButton href={BOOKING_URL} event="cta_book_call">
-            Hire Mykola Rudnev
-          </CtaButton>
-          <CtaButton to={ROUTES.frontendDeveloper} variant="secondary">
-            Front-end hire page
-          </CtaButton>
-          <CtaButton to={ROUTES.magentoSupport} variant="secondary">
-            Magento / Hyvä support
-          </CtaButton>
+      <PageHeader title="About Mykola Rudnev" subtitle="Full-stack developer based in Lublin, Poland." />
+      <section className={PAGE_CONTENT_CLASS + " grid gap-10 pb-24 md:grid-cols-[2fr_1fr]"}>
+        <div className="max-w-3xl space-y-6 text-lg leading-relaxed text-ink-2">
+          <p>I started in commercial web development in 2020. My work spans Magento and Hyvä storefronts, Shopify themes, and React and Next.js applications.</p>
+          <p>At HUBER SE I led the frontend redesign and migration from Adobe Commerce headless to Magento Open Source and Hyvä. At HRK I worked on Gatsby templates for job listings, load times and technical SEO.</p>
+          <p>I also build my own products to explore the parts of a project beyond the storefront, like connecting a catalog to search or scheduling invoice follow-ups.</p>
+          <Link href={ROUTES.caseStudies} className="inline-flex min-h-11 items-center gap-2 font-bold text-accent hover:underline">
+            See the projects <FiArrowRight aria-hidden />
+          </Link>
         </div>
-      </PageHeader>
-
-      <section className={`pb-8 ${PAGE_CONTENT_CLASS}`}>
-        <GlassCard className="p-8 md:p-10 space-y-5 text-ink-2 leading-relaxed">
-          <p>
-            <strong className="text-ink">Mykola Rudnev</strong> is a Lead Full Stack Developer
-            based in Lublin, Poland. He works remotely with English- and Polish-speaking product
-            teams and Magento store owners across the EU.
-          </p>
-          <p>
-            If you need to <strong className="text-ink">hire a lead full stack developer</strong>{" "}
-            who already ships production code — React, Next.js, TypeScript, Magento 2 / Hyvä, Shopify
-            Liquid — this is the profile. Recent work: the HUBER SE Hyvä storefront (catalog
-            Lighthouse 99–100), Duehint (live B2B SaaS for invoice reminders), and Claspwell, a Magento-native AI sales assistant he built as founder.
-          </p>
-          <p>
-            Engagement is direct B2B: screening call for hiring managers, or a short store brief for
-            Magento / Hyvä support. No agency account layers.
-          </p>
-        </GlassCard>
+        <aside className="space-y-5 self-start bg-sheet p-7">
+          <h2 className="text-2xl">Background</h2>
+          <p className="leading-relaxed text-ink-2">React, Next.js, TypeScript, Magento 2, Hyvä and Shopify.</p>
+          <a href="/CV-Front-end__Developer_Mykola_Rudnev.pdf" className="inline-flex min-h-11 items-center gap-2 font-bold text-accent hover:underline">
+            View my CV (PDF) <FiDownload aria-hidden />
+          </a>
+        </aside>
       </section>
-
-      <FaqSection items={ABOUT_FAQ} />
     </>
   )
 }

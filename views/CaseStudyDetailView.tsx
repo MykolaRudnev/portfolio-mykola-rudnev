@@ -1,7 +1,6 @@
 import { PageHeader } from "@/components/ui/PageHeader"
 import { PrefetchLink } from "@/components/ui/PrefetchLink"
 import GlassCard from "@/components/ui/GlassCard"
-import { CtaButton } from "@/components/ui/CtaButton"
 import { VisualProofSection } from "@/components/case-studies/VisualProofSection"
 import type { CaseStudy } from "@/constants/case-studies"
 import { ROUTES } from "@/constants/routes"
@@ -21,7 +20,7 @@ export function CaseStudyDetailView({ study }: CaseStudyDetailViewProps) {
         <p className="text-sm text-ink-2">
           {study.client} · {study.industry} · {study.projectType}{study.year ? ` · ${study.year}` : ""}
         </p>
-        {study.liveUrl && (
+        {study.liveUrl && !["claspwell-magento-ai", "duehint-b2b-saas"].includes(study.slug) && (
           <p className="mt-3">
             <a
               href={study.liveUrl}
@@ -51,7 +50,6 @@ export function CaseStudyDetailView({ study }: CaseStudyDetailViewProps) {
           <p className="text-ink-2">{study.myRole}</p>
         </GlassCard>
         <div className="text-center pt-8">
-          <CtaButton to={ROUTES.contact}>Discuss a similar project</CtaButton>
           <p className="mt-6">
             <PrefetchLink href={ROUTES.caseStudies} className="text-ink-2 hover:text-ink text-sm">
               ← All case studies

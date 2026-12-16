@@ -14,10 +14,6 @@ describe("metadata", () => {
     for (const path of [
       ROUTES.home,
       ROUTES.about,
-      ROUTES.frontendDeveloper,
-      ROUTES.magentoSupport,
-      ROUTES.pricing,
-      ROUTES.emergencySupport,
       ROUTES.caseStudies,
       ROUTES.contact,
     ]) {

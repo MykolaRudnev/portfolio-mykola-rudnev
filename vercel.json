@@ -1,8 +1,1 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "git": {
-    "deploymentEnabled": {
-      "design/blue-portfolio-20261216": false
-    }
-  }
-}
+{}

@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority:
       path === ROUTES.home
         ? 1
-        : path === ROUTES.about || path === ROUTES.frontendDeveloper || path === ROUTES.magentoSupport
+        : path === ROUTES.about
           ? 0.9
           : 0.8,
   }))
