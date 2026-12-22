@@ -15,7 +15,7 @@ describe("Portfolio homepage", () => {
     expect(screen.getByRole("heading", { name: "ImportCheck" })).toBeInTheDocument()
   })
 
-  it("manually switches between HUBER SE, Claspwell and HRK with working case links", () => {
+  it("manually switches between HUBER SE, Claspwell, HRK and Sleepfall with working case links", () => {
     render(<AudienceRouter />)
     const work = within(screen.getByRole("region", { name: "Selected work" }))
     expect(work.getByRole("heading", { name: "HUBER SE" })).toBeInTheDocument()
@@ -24,6 +24,8 @@ describe("Portfolio homepage", () => {
     expect(work.getByRole("link", { name: "Read the Claspwell case study" })).toHaveAttribute("href", ROUTES.caseStudyDetail("claspwell-magento-ai"))
     fireEvent.click(work.getByRole("button", { name: "HRK" }))
     expect(work.getByRole("link", { name: "Read the HRK case study" })).toHaveAttribute("href", ROUTES.caseStudyDetail("hrk-seo-growth"))
+    fireEvent.click(work.getByRole("button", { name: "Next project" }))
+    expect(work.getByRole("link", { name: "Read the Sleepfall case study" })).toHaveAttribute("href", ROUTES.caseStudyDetail("sleepfall-android-game"))
     fireEvent.click(work.getByRole("button", { name: "Next project" }))
     expect(work.getByRole("heading", { name: "HUBER SE" })).toBeInTheDocument()
   })

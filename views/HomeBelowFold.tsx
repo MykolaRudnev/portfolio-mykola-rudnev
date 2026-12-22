@@ -20,6 +20,10 @@ const products = [
     detail: "A Magento catalog assistant I built from the product sync up to the storefront widget.",
   },
   {
+    name: "Sleepfall", slug: "sleepfall-android-game",
+    detail: "An Android game about falling through dreams. I direct the rules, the paper art and the testing on real phones.",
+  },
+  {
     name: "ImportCheck",
     detail: "A CSV validation project I built to flag potential duplicates and missing fields before an import.",
   },

@@ -22,8 +22,8 @@ describe("routing constants", () => {
 })
 
 describe("case studies", () => {
-  it("includes seventeen published case studies with required sections", () => {
-    expect(detailedCaseStudies).toHaveLength(17)
+  it("includes eighteen published case studies with required sections", () => {
+    expect(detailedCaseStudies).toHaveLength(18)
     for (const study of detailedCaseStudies) {
       expect(study.slug).toBeTruthy()
       expect(study.startingPoint.length).toBeGreaterThan(20)

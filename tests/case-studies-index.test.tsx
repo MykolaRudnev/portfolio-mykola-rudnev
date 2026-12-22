@@ -7,7 +7,7 @@ import { ROUTES } from "@/constants/routes"
 describe("Case Studies index", () => {
   it("shows a link to every published case exactly once in the case studies section", () => {
     render(<CaseStudiesPage />)
-    const cases = within(screen.getByRole("region", { name: /all 17 case studies/i }))
+    const cases = within(screen.getByRole("region", { name: /all 18 case studies/i }))
     const paths = cases.getAllByRole("link").map((link) => link.getAttribute("href"))
     expect(paths.sort()).toEqual(detailedCaseStudies.map(({ slug }) => ROUTES.caseStudyDetail(slug)).sort())
   })

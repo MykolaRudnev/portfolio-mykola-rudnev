@@ -16,16 +16,16 @@ export function CaseStudiesPage() {
     <>
       <PageHeader
         title="Projects & case studies"
-        subtitle="Storefronts, product applications and platform migrations. Here’s what I built and what changed."
+        subtitle="Storefronts, product applications, platform migrations and a game. Here’s what I built and what changed."
       />
       <section className="mx-auto w-full max-w-7xl px-5 pb-14 sm:px-8" aria-labelledby="case-studies-heading">
         <h2 id="case-studies-heading" className="mb-6 text-3xl font-bold">All {detailedCaseStudies.length} case studies</h2>
-        <div className="grid gap-8 md:grid-cols-3">
+        <div className="grid gap-8 md:grid-cols-2 md:gap-y-12">
           {selectedWork.map(({ slug, image, name, summary }) => (
             <article key={slug}>
               <Link href={ROUTES.caseStudyDetail(slug)} className="group grid content-start gap-4">
                 <div className="relative aspect-[2/1] bg-paper-2">
-                  <Image src={image} alt="" fill sizes="(min-width:768px) 32vw, 94vw" className="object-cover object-top" />
+                  <Image src={image} alt="" fill sizes="(min-width:1280px) 592px, (min-width:768px) 47vw, 94vw" className="object-cover object-top" />
                 </div>
                 <h3 className="inline-flex min-h-11 items-center gap-2 text-2xl group-hover:text-accent">
                   {name} <FiArrowRight aria-hidden />

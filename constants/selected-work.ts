@@ -20,4 +20,11 @@ export const selectedWork = [
     summary: "I rebuilt the recruitment frontend, made reusable templates for job listings and improved loading, internal links and technical SEO.",
     image: "/images/projects/hrk-project.png",
   },
+  {
+    name: "Sleepfall",
+    slug: "sleepfall-android-game",
+    label: "Android game · Godot",
+    summary: "I’m building a one-finger falling game that looks like a paper book: five dreams, five bosses and 12 languages. It’s in testing before Google Play.",
+    image: "/images/case-studies/sleepfall/cover.webp",
+  },
 ]

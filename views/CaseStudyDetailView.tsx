@@ -2,6 +2,7 @@ import { PageHeader } from "@/components/ui/PageHeader"
 import { PrefetchLink } from "@/components/ui/PrefetchLink"
 import GlassCard from "@/components/ui/GlassCard"
 import { VisualProofSection } from "@/components/case-studies/VisualProofSection"
+import { ScreensSection } from "@/components/case-studies/ScreensSection"
 import type { CaseStudy } from "@/constants/case-studies"
 import { ROUTES } from "@/constants/routes"
 
@@ -34,7 +35,9 @@ export function CaseStudyDetailView({ study }: CaseStudyDetailViewProps) {
         )}
       </PageHeader>
 
-      <article className="px-6 max-w-3xl mx-auto pb-24 space-y-12">
+      {study.screens && <ScreensSection name={study.client} screens={study.screens} />}
+
+      <article className={`px-6 max-w-3xl mx-auto pb-24 space-y-12 ${study.screens ? "pt-16" : ""}`}>
         <MetaBlock study={study} />
         <Section title="Starting point" content={study.startingPoint} />
         {study.whatIDid.map((block) => (

@@ -11,6 +11,13 @@ export interface CaseStudyVisualProof {
   caption?: string
 }
 
+export interface CaseStudyScreen {
+  src: string
+  alt: string
+  title: string
+  caption: string
+}
+
 export interface CaseStudySection {
   title: string
   items: string[]
@@ -36,6 +43,7 @@ export interface CaseStudy {
   seoDescription: string
   liveUrl?: string
   visualProof?: CaseStudyVisualProof[]
+  screens?: CaseStudyScreen[]
 }
 
 export const detailedCaseStudies: CaseStudy[] = [
@@ -260,6 +268,68 @@ export const detailedCaseStudies: CaseStudy[] = [
     seoTitle: "Duehint Case Study — B2B Invoice Reminder SaaS | Mykola Rudnev",
     seoDescription:
       "Duehint — commercial B2B SaaS for automated invoice follow-ups and payment reminders. End-to-end build: Next.js, backend, database, auth, and production deployment.",
+  },
+  {
+    slug: "sleepfall-android-game",
+    title: "Sleepfall — a one-finger Android game",
+    client: "Sleepfall",
+    industry: "Mobile games",
+    projectType: "Own Android game, in testing",
+    stack: ["Godot 4.8", "GDScript", "Android", "Python asset tools", "Google Flow", "Lyria", "Claude Code"],
+    collaboration: "Solo project, built with AI coding agents",
+    year: "2026",
+    lang: "en",
+    summary:
+      "A boy falls asleep and drops through his own dreams. You steer him with one finger, dodge the nightmares and meet a boss at the bottom of every dream.",
+    startingPoint:
+      "I wanted a calm game that works with one thumb and looks like a handmade paper book. It also had to run smoothly on ordinary Android phones, not only on expensive ones.",
+    whatIDid: [
+      {
+        title: "Game design",
+        items: [
+          "One finger does everything: drag to steer, catch sheep to keep the dream going, grab stars to hit the boss.",
+          "Built ten dreams with ten bosses. Five are open for the first release, so players can judge those before the rest arrive.",
+          "Kept the rules apart from the graphics. Bots of three skill levels play whole runs and show where the difficulty jumps.",
+        ],
+      },
+      {
+        title: "Paper art",
+        items: [
+          "Directed one matte paper look for every hero, boss, room and wall, generated in Google Flow.",
+          "Wrote Python tools that cut the sheets into sprites, seamless walls and animation frames.",
+        ],
+      },
+      {
+        title: "Speed on real phones",
+        items: [
+          "The game stuttered on a mid-range Realme phone, so I measured each part of the frame before changing anything.",
+          "Moved the walls into a shader, grouped small lights into one texture and loaded music and walls in the background.",
+          "Draw calls fell from 173–281 to 85–140 per frame.",
+        ],
+      },
+    ],
+    outcome:
+      "The game runs from start to finish in 12 languages and works offline. The Google Play build is ready, with no ads, purchases or data collection. Next comes a test with real players.",
+    metrics: [
+      { label: "Status", after: "Testing before Google Play" },
+      { label: "Dreams", after: "5 open, 10 built" },
+      { label: "Languages", after: "12" },
+      { label: "Draw calls per frame", before: "173–281", after: "85–140" },
+      { label: "Late frames, two-core emulator, Dec 2026", before: "3.5–7.5%", after: "0–0.3%" },
+      { label: "Download size", after: "About 109 MB" },
+    ],
+    myRole:
+      "I own the idea, the rules, the art direction, the phone testing and the release. The code is written with Claude Code under my direction, and the artwork and music come from Google Flow and Lyria.",
+    seoTitle: "Sleepfall Case Study — Android Game in Godot | Mykola Rudnev",
+    seoDescription:
+      "How I built Sleepfall, a one-finger falling game for Android in Godot 4: paper-cut art, five dreams with bosses, 12 languages and smooth frames on ordinary phones.",
+    screens: [
+      { src: "/images/case-studies/sleepfall/nutcracker.webp", alt: "The boy falls past snowy houses towards the Mouse King", title: "The Nutcracker", caption: "The Mouse King" },
+      { src: "/images/case-studies/sleepfall/ice.webp", alt: "The boy falls between ice crystals towards a white giant", title: "Ice", caption: "The Snow Giant" },
+      { src: "/images/case-studies/sleepfall/lava.webp", alt: "The boy falls between lava cliffs towards a red dragon", title: "Lava", caption: "The Dragon" },
+      { src: "/images/case-studies/sleepfall/castle.webp", alt: "The boy falls past castle towers towards a vampire count", title: "The castle", caption: "The Count" },
+      { src: "/images/case-studies/sleepfall/clocks.webp", alt: "The boy falls between gears towards an angry alarm clock", title: "City of clocks", caption: "The Alarm Clock" },
+    ],
   },
   {
     slug: "pixel25-shopify-garage",

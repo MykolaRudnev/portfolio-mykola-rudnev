@@ -15,3 +15,4 @@ Personal portfolio of a full-stack developer based in Lublin, Poland. Areas of w
 - [Claspwell](https://www.mrudnev.com/case-studies/claspwell-magento-ai): catalog assistant with Magento sync, search API and storefront widget.
 - [HRK](https://www.mrudnev.com/case-studies/hrk-seo-growth): Gatsby recruitment frontend, reusable listings and technical SEO.
 - [Duehint](https://www.mrudnev.com/case-studies/duehint-b2b-saas): invoice reminder application.
+- [Sleepfall](https://www.mrudnev.com/case-studies/sleepfall-android-game): one-finger Android game built in Godot, in testing.
