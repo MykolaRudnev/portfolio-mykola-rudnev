@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server"
 import { Resend } from "resend"
+import { plLeadSchema } from "@/lib/pl-lead"
 
 const RECAPTCHA_VERIFY_URL = "https://www.google.com/recaptcha/api/siteverify"
 const SCORE_THRESHOLD = 0.5
@@ -33,6 +34,11 @@ function formatEmailBody(body: ContactBody): string {
 export async function POST(request: Request) {
   const body = (await request.json()) as ContactBody
   if (!body?.formType) return NextResponse.json({ error: "Missing form type" }, { status: 400 })
+  if (body.formType === "pl_shopify") {
+    // Bots fill the hidden field: answer as usual and drop the message.
+    if (body.website) return NextResponse.json({ message: "Message sent successfully" })
+    if (!plLeadSchema.safeParse(body).success) return NextResponse.json({ error: "Invalid fields" }, { status: 400 })
+  }
 
   const recaptchaSecret = process.env.RECAPTCHA_SECRET_KEY
   if (recaptchaSecret && body.recaptchaToken) {
@@ -44,6 +50,11 @@ export async function POST(request: Request) {
   const toEmail = process.env.CONTACT_TO_EMAIL ?? "rudnevmykola@gmail.com"
 
   if (!resendKey) {
+    // Never confirm a message that nobody will receive.
+    if (process.env.NODE_ENV === "production") {
+      console.error("RESEND_API_KEY is missing, contact form message not delivered")
+      return NextResponse.json({ error: "Failed to send email" }, { status: 503 })
+    }
     console.info("Contact form submission (no RESEND_API_KEY):", body)
     return NextResponse.json({ message: "Message received (dev mode)" })
   }
@@ -54,6 +65,7 @@ export async function POST(request: Request) {
   const { error } = await resend.emails.send({
     from: process.env.CONTACT_FROM_EMAIL ?? "Portfolio <onboarding@resend.dev>",
     to: [toEmail],
+    replyTo: body.email,
     subject,
     text: formatEmailBody(body),
   })

@@ -1,0 +1,33 @@
+.page {
+  /* Polish letters come from the latin-ext file, everything else from the site font. */
+  --font-sans: var(--font-manrope-ext), var(--font-manrope), Arial, sans-serif;
+  --font-display: var(--font-sans);
+  font-family: var(--font-sans);
+}
+
+.page :is(h1, h2, h3) {
+  font-family: var(--font-display);
+}
+
+.receipt {
+  font-variant-numeric: tabular-nums;
+  padding-bottom: 3.5rem;
+  /* Torn edge */
+  mask: conic-gradient(from -45deg at bottom, transparent, #000 1deg 89deg, transparent 90deg) 50% / 18px 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .slot {
+    overflow: clip;
+    overflow-clip-margin: 0;
+  }
+
+  .receipt {
+    animation: print 1100ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@keyframes print {
+  from { transform: translateY(-6rem); }
+  to { transform: translateY(0); }
+}

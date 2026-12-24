@@ -11,6 +11,7 @@ export const ROUTES = {
   caseStudies: "/case-studies",
   caseStudyDetail: (slug: string) => `/case-studies/${slug}`,
   contact: "/contact",
+  plShopifyPricing: "/pl/shopify-cennik",
 } as const
 
 export const ALL_ROUTES = [ROUTES.home, ROUTES.about, ROUTES.caseStudies, ROUTES.contact] as const

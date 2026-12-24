@@ -27,7 +27,7 @@ export function FormField({ label, error, children }: FormFieldProps) {
         "aria-describedby": errorId,
       })}
       {error && (
-        <p id={errorId} className="text-sm text-red-400" role="alert">
+        <p id={errorId} className="text-sm text-red-700" role="alert">
           {error}
         </p>
       )}

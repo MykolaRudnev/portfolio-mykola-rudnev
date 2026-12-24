@@ -4,6 +4,7 @@ import Script from "next/script"
 import Navbar from "@/components/Navbar"
 import { BackToTop } from "@/components/ui/BackToTop"
 import Footer from "@/components/Footer"
+import { SiteChrome } from "@/components/SiteChrome"
 import { JsonLdScript } from "@/components/seo/JsonLdScript"
 import { personJsonLd, websiteJsonLd } from "@/lib/json-ld"
 import { getMetadataForPath } from "@/lib/metadata"
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={manrope.variable}>
+    <html lang="en" className={manrope.variable} suppressHydrationWarning>
       <head>
         <meta
           name="google-site-verification"
@@ -40,16 +41,25 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <JsonLdScript data={[personJsonLd, websiteJsonLd]} />
       </head>
       <body className="font-sans antialiased">
-        <a href="#main-content" className="skip-link">
-          Skip to main content
-        </a>
         <div className="min-h-screen bg-paper text-ink selection:bg-accent selection:text-paper">
-          <Navbar />
-          <main id="main-content" className="relative z-10 flex flex-col">
+          <SiteChrome
+            header={
+              <>
+                <a href="#main-content" className="skip-link">
+                  Skip to main content
+                </a>
+                <Navbar />
+              </>
+            }
+            footer={
+              <>
+                <Footer />
+                <BackToTop />
+              </>
+            }
+          >
             {children}
-          </main>
-          <Footer />
-          <BackToTop />
+          </SiteChrome>
         </div>
         <Script
           src="https://cloud.umami.is/script.js"

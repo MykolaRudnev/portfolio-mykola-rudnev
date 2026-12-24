@@ -4,6 +4,7 @@ export type ContactFormType =
   | "client"
   | "magento_brief"
   | "emergency"
+  | "pl_shopify"
 
 export interface ContactPayload {
   formType: ContactFormType

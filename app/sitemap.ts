@@ -24,5 +24,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
-  return [...staticEntries, ...caseStudyEntries]
+  return [
+    ...staticEntries,
+    ...caseStudyEntries,
+    { url: `${SITE_URL}${ROUTES.plShopifyPricing}`, lastModified, changeFrequency: "monthly", priority: 0.8 },
+  ]
 }

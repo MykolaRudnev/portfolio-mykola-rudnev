@@ -9,6 +9,7 @@ export type AnalyticsEvent =
   | "form_submit_recruiter"
   | "form_submit_client"
   | "form_submit_emergency"
+  | "form_submit_pl_shopify"
 
 interface UmamiTracker {
   track?: (event: string) => void
