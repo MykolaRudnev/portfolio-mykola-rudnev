@@ -332,19 +332,20 @@ export const detailedCaseStudies: CaseStudy[] = [
     ],
   },
   {
-    slug: "pixel25-shopify-garage",
-    title: "Pixel25 — Shopify garage SaaS storefront",
-    client: "Pixel25",
+    slug: "gad24-shopify-garage",
+    title: "GAD24 — Shopify garage SaaS storefront",
+    client: "GAD24",
     industry: "Automotive / SaaS",
     projectType: "Custom Shopify theme — application-style garage UI",
     stack: ["Shopify", "Liquid", "JavaScript", "Custom sections & blocks", "JSON templates"],
     collaboration: "Custom theme from scratch on Liquid, Shopify Admin configuration",
     year: "2025–2026",
     lang: "en",
+    liveUrl: "https://gad24.world",
     summary:
       "Not a generic shop: an automotive garage SaaS storefront where AI-assisted garage creation for cars sits on a custom Shopify theme.",
     startingPoint:
-      "The product needed a Shopify storefront that behaves more like an application than a brochure shop — custom Liquid sections, garage-style UI, and Admin-configurable blocks rather than an off-the-shelf theme.",
+      "GAD24 (formerly Pixel25) needed a Shopify storefront that behaves more like an application than a brochure shop — custom Liquid sections, garage-style UI, and Admin-configurable blocks rather than an off-the-shelf theme.",
     whatIDid: [
       {
         title: "Custom theme",
@@ -362,7 +363,7 @@ export const detailedCaseStudies: CaseStudy[] = [
       },
     ],
     outcome:
-      "A custom Liquid theme that can host an AI garage workflow on Shopify — closer to a product UI than a standard theme customization. Still in development; screenshots can be refreshed when a public URL is stable.",
+      "A custom Liquid theme that can host an AI garage workflow on Shopify — closer to a product UI than a standard theme customization. Screenshots can be refreshed as the live storefront evolves.",
     metrics: [
       { label: "Platform", after: "Shopify custom theme" },
       { label: "Build", after: "Liquid sections & blocks from scratch" },
@@ -370,7 +371,7 @@ export const detailedCaseStudies: CaseStudy[] = [
     ],
     myRole:
       "Shopify theme developer — custom Liquid architecture, Admin schema, garage-oriented UI components.",
-    seoTitle: "Pixel25 Case Study — Shopify Garage SaaS Theme | Mykola Rudnev",
+    seoTitle: "GAD24 Case Study — Shopify Garage SaaS Theme | Mykola Rudnev",
     seoDescription:
       "Custom Shopify theme in Liquid for an automotive garage SaaS storefront — application-style sections, Admin configuration, AI garage flow.",
   },

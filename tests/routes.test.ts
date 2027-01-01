@@ -7,6 +7,10 @@ describe("routing constants", () => {
     expect(ALL_ROUTES).toEqual(["/", "/about", "/case-studies", "/contact"])
     expect(LEGACY_REDIRECTS).toContainEqual([ROUTES.pricing, ROUTES.contact])
     expect(LEGACY_REDIRECTS).toContainEqual([ROUTES.magentoSupport, "/#expertise"])
+    expect(LEGACY_REDIRECTS).toContainEqual([
+      "/case-studies/pixel25-shopify-garage",
+      "/case-studies/gad24-shopify-garage",
+    ])
   })
 
   it("has unique SEO meta per static page", () => {
