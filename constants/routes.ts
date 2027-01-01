@@ -21,6 +21,7 @@ export const LEGACY_REDIRECTS = [
   [ROUTES.magentoSupport, "/#expertise"],
   [ROUTES.emergencySupport, ROUTES.contact],
   [ROUTES.pricing, ROUTES.contact],
+  ["/case-studies/pixel25-shopify-garage", ROUTES.caseStudyDetail("gad24-shopify-garage")],
 ] as const
 
 export interface PageSeoMeta {

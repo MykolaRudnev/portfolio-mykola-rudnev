@@ -134,8 +134,9 @@ export const SHOPIFY_PROJECT_HIGHLIGHTS: ProjectHighlight[] = [
     link: "https://glasy.pl/",
   },
   {
-    name: "Pixel25",
-    summary: "Automotive garage SaaS — application-style Liquid sections, AI garage flow (in development)",
+    name: "GAD24",
+    summary: "Automotive garage SaaS — application-style Liquid sections, AI garage flow",
+    link: "https://gad24.world",
   },
   {
     name: "Warmsome",

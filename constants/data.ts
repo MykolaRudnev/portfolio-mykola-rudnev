@@ -59,8 +59,9 @@ export const projects: Project[] = [
         technologies: ["Shopify", "Liquid", "JavaScript", "HTML/CSS"]
     },
     {
-        name: "Pixel25",
-        description: "Automotive / garage SaaS storefront on a custom Shopify theme. Application-style Liquid sections and AI-assisted garage creation for cars listed for sale. In development.",
+        name: "GAD24",
+        description: "Automotive / garage SaaS storefront on a custom Shopify theme. Application-style Liquid sections and AI-assisted garage creation for cars listed for sale.",
+        link: "https://gad24.world",
         image: "/images/projects/placeholder.png",
         technologies: ["Shopify", "Liquid", "JavaScript", "Custom sections"]
     },
@@ -330,7 +331,7 @@ export const workExperiences: WorkExperience[] = [
             'Shopify (Liquid):',
             'Developed and customized 6 Shopify stores from Figma — custom Liquid themes, not preset restyles.',
             'Glasy (glasy.pl) — live eyewear store: homepage, PLP, header, footer, Admin sections from scratch.',
-            'Pixel25 — automotive garage SaaS storefront with application-style Liquid sections (in development).',
+            'GAD24 (gad24.world) — automotive garage SaaS storefront with application-style Liquid sections.',
             "Warmsome (warmsome.com), Berg's (bergs.co), Ascent (development store), Diamandia (theme work; version not released).",
             'Delivered Home, Collection/PLP, Product/PDP, footer, custom elements and Shopify Admin configuration.'
         ]
